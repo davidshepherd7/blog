@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.0">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2024-06-05T21:00:57+01:00</updated><id>/feed.xml</id><title type="html">Typical Technological Trickery</title><entry><title type="html">Are custom dev setups worthwhile?</title><link href="/are-custom-dev-setups-worthwhile.html" rel="alternate" type="text/html" title="Are custom dev setups worthwhile?" /><published>2021-11-20T00:00:00+00:00</published><updated>2021-11-20T00:00:00+00:00</updated><id>/are-custom-dev-setups-worthwhile</id><content type="html" xml:base="/are-custom-dev-setups-worthwhile.html">&lt;p&gt;I work on a heavily customised version of Ubuntu which I treat a bit like Arch
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.0">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2026-12-07T12:43:01+00:00</updated><id>/feed.xml</id><title type="html">Typical Technological Trickery</title><entry><title type="html">Are custom dev setups worthwhile?</title><link href="/are-custom-dev-setups-worthwhile.html" rel="alternate" type="text/html" title="Are custom dev setups worthwhile?" /><published>2021-11-20T00:00:00+00:00</published><updated>2021-11-20T00:00:00+00:00</updated><id>/are-custom-dev-setups-worthwhile</id><content type="html" xml:base="/are-custom-dev-setups-worthwhile.html">&lt;p&gt;I work on a heavily customised version of Ubuntu which I treat a bit like Arch
 Linux but with more stable packages (i.e. custom X session with no GNOME etc,
-only running what I configure). I also use Emacs with a lot of configuration for
-almost all of my programming work. I was nudged down this path by &lt;a href=&quot;https://nakamotoinstitute.org/static/docs/taoup.pdf&quot;&gt;The Art of
-Unix Programming&lt;/a&gt;, and I
-assumed that it would pay off but didn’t have much real foresight on the issue.
+only running what I configure). On top of this I use Emacs, with a lot of configuration, for
+almost all of my programming work. I was nudged down this customisation-heavy Linux-as-IDE path by &lt;a href=&quot;https://nakamotoinstitute.org/static/docs/taoup.pdf&quot;&gt;The Art of
+Unix Programming&lt;/a&gt;,
+assuming that it would pay off but without much real foresight on the issue.
 In retrospect this kind of setup has some tradeoffs so I’m often unsure whether
 to recommend that younger engineers do something similar or stick with more
 standardised tools.&lt;/p&gt;
@@ -26,68 +26,64 @@ be sensible in the alternative layout.&lt;/li&gt;
 already understand the basics additional configuration is easy.&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;p&gt;But maybe the most important thing is the knowledge that you get along the way.
+&lt;p&gt;But maybe the real treasure of deep customisation is the knowledge that you build along the way.
 In customising your environment you are forced to learn all sorts of little
-things which can pay off later. I first learned about systemd, bash scripting,
-udev, makefiles and much more in this way. All of these examples have been
-useful in my day job. Learning about such things while trying to make your
+things, many of which pay off later in your career. Some systems I first explored in this way were systemd, bash scripting,
+udev, and makefiles; all of which were later useful in my day job. And learning while trying to make your
 window manager do something neat is much more fun and rewarding than learning
-them from books or exercises. In fact I suspect almost no-one learns this stuff
+from books or exercises. In fact I suspect almost no-one learns this kind of thing
 in an academic way because it would be so dull!&lt;/p&gt;
 
-&lt;p&gt;You also gain more abstract knowledge too. The practice of customising your
-environment pushes you to work closely with a wide variety of software written
-in a wide variety of languages. This exposes you to various philosophies on
-configuration, updating, compilation, dependency management, correctness etc.
-For example you gain an appreciation for simple interfaces and code because it
+&lt;p&gt;Customising your dev environment also helps to build more abstract knowledge. It pushes you 
+to do non-trivial work in a wide variety of software, which exposes you to a multitude of
+philosophies on how software should be built and operated–configuration, updating, compilation, dependency management, correctness etc.
+You gain an appreciation for simple interfaces (and code) because the simplicity
 makes your life eaisier. You get to see how different styles of typechecking and
-auotmated testing play out in terms of how reliable the software is (spoiler:
-old untested lisp code often doesn’t do as well as e.g. well tested Haskell).&lt;/p&gt;
+auotmated testing play out in terms of how reliable the software is.&lt;/p&gt;
 
-&lt;p&gt;Along the same lines, you are pushed to experiment with multiple languages. My
-go to languages for real work are python, C++, and javascript, but through
+&lt;p&gt;Along the same lines by customising many pieces of software you find yourself experimenting with more 
+languages. My go to languages for real work are python, C++, and javascript; but through
 environment configuration I’ve had plenty of exposure to outliers like lisp,
-Haskell and bash. This makes it easier to understand new languages or language
-features e.g. my prior experience with lisp made it particularly easy for me to
-understand javascript well.&lt;/p&gt;
+Haskell and bash. This has made it easier to understand new languages or language
+features, e.g. my prior experience with lisp allowed me to quickly develop a deep
+understanding of javascript.&lt;/p&gt;
 
-&lt;p&gt;One downside of all this is that it takes some work. As long as it’s still fun
-this isn’t a problem, but sometimes these days I just want my computers to work
+&lt;p&gt;But the implications aren’t all positive. One downside of all this is that it takes some work. As long as it’s still fun
+this isn’t a problem, but these days I sometimes just want my computers to work
 without needing to think about anything. An example: my laptop doesn’t currently
-autodetect external monitors. I know that I could write a udev rule to
+auto-detect external monitors. I know that I could fix this by writing a udev rule to
 automatically run the appropriate xrandr command but I haven’t bothered yet. So
 2.5 years after switching from a desktop to a laptop I still run a command
 whenever I plug in a monitor.&lt;/p&gt;
 
-&lt;p&gt;Another is that sometimes you just have to live with something a little janky.
-In my case I wanted a status bar containing live graphs of CPU/memory/disk and
-applets for wifi, volume, skype, etc. But I couldn’t find anything that supports
-both so I’m actually running two status bars that look like they are one. This
-is fine except that depending on the screen size there can be a slight gap or
-overlap between them. Purely an aesthetic issue, but annoying nonetheless.&lt;/p&gt;
+&lt;p&gt;Another downside is that sometimes you have to live with something a little janky.
+In my case I wanted a status bar containing live graphs of CPU/memory/disk as well as
+applets for things like networking and volume controls. But I couldn’t find anything that supports
+both, so instead I’m actually running two status bars configured to look the same. Two separate bars
+works suprisingly well except that depending on the screen size there can be a slight gap or
+overlap between them. This gap is purely an aesthetic issue, but annoying nonetheless.&lt;/p&gt;
 
 &lt;p&gt;But maybe the biggest downside: the more standard your environment is the more
 you can benefit from economies of scale in getting new features and keeping
-everything bug-free. For example this seems to be happening with VS code - any
-new text editing idea is quickly added to VS code, but sometimes they take
+everything bug-free. This seems to be happening with VS code - any
+new text editing idea is quickly added to VS code, but typically takes
 longer to reach Emacs (and longer still for a high quality version). Similarly
-when you work for a sufficiently large company they will likely have some
-engineers working on tooling and the more standard your enviroment is the more
-you can benefit from this.&lt;/p&gt;
+large companies usually have some engineers working on tooling, and the more standard your development setup 
+is the more you can benefit from this.&lt;/p&gt;
 
-&lt;p&gt;An aside: some people avoid doing a lot of custom configuration because they
+&lt;p&gt;One last complaint that I’ve heard: some people avoid doing a lot of custom configuration because they
 want to be able to work easily on other people’s computers. I haven’t found this
 to be an issue yet: I’ve probably spent double-digit hours working on other
 people’s computers vs &amp;gt;20,000 hours on mine!&lt;/p&gt;
 
-&lt;p&gt;So to sum it up: maybe. Some configuration is probably worth the effort (e.g.
+&lt;p&gt;So to answer the question of the title: maybe. Some configuration is probably worth the effort (e.g.
 tiling window managers and custom OS-level hotkeys are low effort, high payoff
 and easy to maintain), others might not be worthwhile directly (e.g. &lt;a href=&quot;https://github.com/davidshepherd7/electric-operator/&quot;&gt;writing
 your own Emacs package to do
 autoformatting&lt;/a&gt;). But
 aside from the direct benefits, tinkering with computers and programming for fun
 outside of work can teach you a lot. If you find configuring your environment
-fun then it is a great way to learn!&lt;/p&gt;</content><author><name></name></author><summary type="html">I work on a heavily customised version of Ubuntu which I treat a bit like Arch Linux but with more stable packages (i.e. custom X session with no GNOME etc, only running what I configure). I also use Emacs with a lot of configuration for almost all of my programming work. I was nudged down this path by The Art of Unix Programming, and I assumed that it would pay off but didn’t have much real foresight on the issue. In retrospect this kind of setup has some tradeoffs so I’m often unsure whether to recommend that younger engineers do something similar or stick with more standardised tools.</summary></entry><entry><title type="html">Writing about my job: Software Engineer at Wave</title><link href="/writing-about-my-job.html" rel="alternate" type="text/html" title="Writing about my job: Software Engineer at Wave" /><published>2021-08-13T00:00:00+01:00</published><updated>2021-08-13T00:00:00+01:00</updated><id>/writing-about-my-job</id><content type="html" xml:base="/writing-about-my-job.html">&lt;p&gt;In response to &lt;a href=&quot;https://forum.effectivealtruism.org/posts/nf72oiJddwDhoJ4QH/you-should-write-about-your-job&quot;&gt;Aaron Gertler’s prompt on the EA
+fun then it is a great way to learn!&lt;/p&gt;</content><author><name></name></author><summary type="html">I work on a heavily customised version of Ubuntu which I treat a bit like Arch Linux but with more stable packages (i.e. custom X session with no GNOME etc, only running what I configure). On top of this I use Emacs, with a lot of configuration, for almost all of my programming work. I was nudged down this customisation-heavy Linux-as-IDE path by The Art of Unix Programming, assuming that it would pay off but without much real foresight on the issue. In retrospect this kind of setup has some tradeoffs so I’m often unsure whether to recommend that younger engineers do something similar or stick with more standardised tools.</summary></entry><entry><title type="html">Writing about my job: Software Engineer at Wave</title><link href="/writing-about-my-job.html" rel="alternate" type="text/html" title="Writing about my job: Software Engineer at Wave" /><published>2021-08-13T00:00:00+01:00</published><updated>2021-08-13T00:00:00+01:00</updated><id>/writing-about-my-job</id><content type="html" xml:base="/writing-about-my-job.html">&lt;p&gt;In response to &lt;a href=&quot;https://forum.effectivealtruism.org/posts/nf72oiJddwDhoJ4QH/you-should-write-about-your-job&quot;&gt;Aaron Gertler’s prompt on the EA
 forum&lt;/a&gt;
 I’m writing a bit about my job. I hope this will be useful to people who are
 considering software engineering as a career path and EA software engineers who
