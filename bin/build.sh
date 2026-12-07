@@ -10,7 +10,7 @@ cd "$(dirname ${BASH_SOURCE[0]})"
 cd ../
 
 SOURCE="${PWD}/src/"
-DEST="${PWD}/build/"
+DEST="${PWD}/doc/" # github pages directory
 
 docker run --rm \
        -p 4000:4000 \

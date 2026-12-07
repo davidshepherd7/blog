@@ -1,3 +1,3 @@
-Just my website/blog. Currently hosted on [Manchester University compsoc servers](http://compsoc.man.ac.uk/~shep/).
+Just my website/blog.
 
-Created using the very neat [Jekyll](http://github.com/mojombo/jekyll).
+http://techtrickery.net/
