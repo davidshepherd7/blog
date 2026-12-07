@@ -18,8 +18,3 @@ docker run --rm \
        --mount "type=bind,source=${DEST},dst=/srv/jekyll/build" \
        -it jekyll/jekyll:4.2.0 \
        jekyll build --source /srv/jekyll/src --destination /srv/jekyll/build
-
-
-docker build . -f server/Dockerfile -t techtrickery-net:latest
-
-
