@@ -10,3 +10,7 @@ plugins:
   - jekyll-feed
 
 exclude: [Gemfile, Gemfile.lock, README.md, build.sh, preview.sh]
+include:
+  # We prevent github actions from running jekyll again by putting this file in
+  # the docs directory.
+  - ".nojekyll"
